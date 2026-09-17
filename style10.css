@@ -370,7 +370,7 @@ button{
     height: 150px;
     background-color: white;
     width: 400px;
-   /* padding: 20px; */
+   padding: 20px;
    
 }
 .con6box1 h4{
@@ -383,7 +383,8 @@ button{
      min-height: 150px;
     background-color: white;
     width: 400px;
-    /* padding: 20px; */
+    
+    padding: 20px;
 }
 .con6box2 h4{
     margin-top: 40px;
@@ -397,6 +398,7 @@ button{
     justify-content: space-around;
   margin-top: 50px;
   font-size: 33px;
+ 
  
 }
 .con6{
@@ -575,5 +577,22 @@ box-sizing: border-box;
         grid-template-columns: 1fr 1fr;
         gap: 30px;
     }
+    .icons2{
+        display: flex;
+        justify-content: center;
+       
+    }
+    .icons{
+        display: flex;
+        justify-content: center;
+       
+    }
+    .con6boxes{
+    display: flex;
+    justify-content: center;
+  margin-top: 50px;
+  font-size: 25px;
+ 
+}
 
 }
